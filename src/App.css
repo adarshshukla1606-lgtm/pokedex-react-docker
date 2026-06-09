@@ -1,0 +1,20 @@
+.App {
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.pokemon-list {
+  width: 30%;
+  border: 1px solid #ccc;
+  padding: 15px;
+}
+
+.pokemon-details {
+  width: 70%;
+  border: 1px solid #ccc;
+  padding: 15px;
+}
